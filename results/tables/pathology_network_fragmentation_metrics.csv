@@ -1,0 +1,13 @@
+﻿metric,observed,random_mean,z,p
+Within-territory share of link weight (%),93.9,40.6,14.4,<0.001
+Within-country share of link weight (%),99.97,85.6,3.7,<0.001
+Territory assortativity (r),0.72,,,
+Country assortativity (r),0.98,,,
+Modularity of territory partition (Q),0.38,,,
+Modularity of Louvain partition (Q),0.59,,,
+NMI Louvain communities vs territory,0.52,,,
+Links between French Guiana and Brazil (edges / shared records),3 / 1,,,
+"External link share, Pará (%)",8.1,60.1,,
+"External link share, Amazonas (%)",21.9,86.4,,
+"External link share, Maranhão (%)",21.1,96.2,,
+"External link share, French Guiana (%)",0.7,96.8,,

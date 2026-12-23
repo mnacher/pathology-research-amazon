@@ -1,0 +1,22 @@
+{
+ "OpenAlex": {
+  "retrieved": 7035,
+  "duplicates": 53,
+  "unique_new": 6982
+ },
+ "PubMed": {
+  "retrieved": 4264,
+  "duplicates": 1945,
+  "unique_new": 2319
+ },
+ "LILACS": {
+  "retrieved": 646,
+  "duplicates": 193,
+  "unique_new": 453
+ },
+ "SciELO": {
+  "retrieved": 326,
+  "duplicates": 260,
+  "unique_new": 66
+ }
+}
